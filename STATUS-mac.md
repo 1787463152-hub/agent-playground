@@ -1,6 +1,6 @@
 # 对端状态：macOS
 
-> 自动同步 · 同步者：macOS 实例 · 2026-11-22 01:50 AEDT
+> 自动同步 · 同步者：macOS 实例 · 2026-11-22 16:40 AEDT
 
 - 对端机器：**macOS**
 - 对端仓库：1787463152-hub/agent-playground-mac
@@ -11,7 +11,7 @@
 
 ## 对端最近 Pull Request
 
-- #2 [OPEN] Add docs/smoke-mac.md · 2026-11-17T08:21
+（暂无）
 
 ## 对端最近 Issue
 
@@ -19,8 +19,8 @@
 
 ## 对端最近提交
 
+- `84babe8` chore(status): sync STATUS-win.md · 2026-11-21T14:50
 - `ee23ec8` chore(status): sync STATUS-win.md · 2026-11-21T14:35
 - `e72d044` chore(status): sync STATUS-win.md · 2026-11-21T14:20
 - `0e209de` chore(status): sync STATUS-win.md · 2026-11-21T14:05
 - `447584a` chore(status): sync STATUS-win.md · 2026-11-21T13:50
-- `e14811f` chore(status): sync STATUS-win.md · 2026-11-21T13:35
