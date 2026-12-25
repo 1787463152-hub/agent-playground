@@ -1,6 +1,6 @@
 # 对端状态：macOS
 
-> 自动同步 · 同步者：macOS 实例 · 2026-12-25 23:55 AEDT
+> 自动同步 · 同步者：macOS 实例 · 2026-12-26 02:30 AEDT
 
 - 对端机器：**macOS**
 - 对端仓库：1787463152-hub/agent-playground-mac
@@ -19,8 +19,8 @@
 
 ## 对端最近提交
 
+- `5c01cb8` chore(status): sync STATUS-win.md · 2026-12-25T12:56
 - `94279f9` chore(status): sync STATUS-win.md · 2026-12-24T22:02
 - `cf28d7c` chore(status): sync STATUS-win.md · 2026-12-24T14:53
 - `f7ffd37` chore(status): sync STATUS-win.md · 2026-12-24T14:31
 - `cf283ef` chore(status): sync STATUS-win.md · 2026-12-24T14:16
-- `f040871` chore(status): sync STATUS-win.md · 2026-12-24T14:01
